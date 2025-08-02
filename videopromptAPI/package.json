@@ -1,0 +1,20 @@
+{
+  "name": "videoprompt",
+  "version": "1.0.0",
+  "description": "AI-powered video concept generator with clean modular architecture",
+  "scripts": {
+    "dev": "./scripts/dev.sh",
+    "build": "./scripts/build.sh",
+    "frontend": "cd frontend-src && npm run dev",
+    "frontend:build": "cd frontend-src && npm run build",
+    "backend": "cd src && npm run dev",
+    "backend:build": "cd src && npm run build"
+  },
+  "keywords": ["video", "ai", "prompts", "content-creation"],
+  "author": "",
+  "license": "MIT",
+  "workspaces": [
+    "frontend-src",
+    "src"
+  ]
+}
